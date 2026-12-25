@@ -1,0 +1,60 @@
+{
+  "ranAt": "2026-12-25T01:54:33.069Z",
+  "source": "https://1click.chaindefuser.com",
+  "assets": 235,
+  "bnbPrice": 464.55,
+  "result": {
+    "verdict": {
+      "decision": "allow",
+      "reasons": [
+        "all guardrails passed"
+      ],
+      "estimatedUsd": 1393.65
+    },
+    "commitment": "9bb7f322d52d7f001aa7725f2cc1f7170c36975cb184908e81cf1ce2cf27cddf",
+    "quote": {
+      "amountIn": "3000000000000000000",
+      "amountOut": "1389191250572315741383",
+      "amountOutFormatted": "1389.191250572315741383",
+      "amountInUsd": 1393.65,
+      "amountOutUsd": 1388.609179438326,
+      "minAmountOut": "1375299338066592583969",
+      "timeEstimateSec": 38,
+      "lossBps": 36,
+      "signaturePresent": true,
+      "timestamp": "2026-12-25T01:54:33.438Z",
+      "correlationId": "ad073b58-8a00-4c9f-ae0c-0d97934ba09e",
+      "confidentialityEcho": "public",
+      "dry": true
+    },
+    "confidentialProbe": "401: confidential quotes require partner JWT (NEAR_INTENTS_JWT) — no quote fabricated",
+    "disclosure": {
+      "commitment": "9bb7f322d52d7f001aa7725f2cc1f7170c36975cb184908e81cf1ce2cf27cddf",
+      "salt": "f8decaa78c07d01b18c607c665f7d325",
+      "revealed": {
+        "originAsset": "nep141:bnb.omdep.near",
+        "destinationAsset": "nep141:bnb-0x55d398326f99059ff775485246999027b3197955.omdep.near",
+        "confidentiality": "basic"
+      },
+      "fieldHashes": {
+        "originAsset": "cad3007793eb42711857bc8f8991e88d1e496796bef6d03830ce58d99edbcdc1",
+        "destinationAsset": "313962622f34d9b239c938c6bc2df5acd320ccc920a6952adb40e3a1c2eba46d",
+        "confidentiality": "9d1af91962ab7c05dde94dd900d849319841c4e0e4c71715dbc689376eca44b8"
+      }
+    }
+  },
+  "audit": [
+    {
+      "at": "2026-12-25T01:54:29.978Z",
+      "event": "intent_evaluated",
+      "commitment": "9bb7f322d52d7f001aa7725f2cc1f7170c36975cb184908e81cf1ce2cf27cddf",
+      "detail": "allow"
+    },
+    {
+      "at": "2026-12-25T01:54:30.205Z",
+      "event": "confidential_auth_required",
+      "commitment": "9bb7f322d52d7f001aa7725f2cc1f7170c36975cb184908e81cf1ce2cf27cddf",
+      "detail": "401: confidential quotes require partner JWT (NEAR_INTENTS_JWT) — no quote fabricated"
+    }
+  ]
+}
