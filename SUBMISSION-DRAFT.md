@@ -1,14 +1,15 @@
 # Submission draft — IntentShroud (BNB Chain Privacy Hackathon, NEAR Intents track)
 
-Status: DRAFT ONLY. Nothing pushed, deployed, posted, or submitted. Deadline 15 Jan 2027 23:59 UTC
-(16 Jan 2027 06:59 WIB). Fill the 4 links after Lyso approves push/deploy/post/upload.
+Status: DRAFT — repo pushed + demo deployed 2026-12-25 (Lyso approved publish). NOT posted on X,
+NOT submitted on HackQuest, video NOT uploaded, JWT application NOT submitted. Deadline 15 Jan 2027
+23:59 UTC (16 Jan 2027 06:59 WIB).
 
-## The 4 required links (placeholders)
+## The 4 required links
 
 | # | Field | Link |
 |---|---|---|
-| 1 | Codebase | `TODO: https://github.com/<user>/intentshroud` (public repo, push on Lyso tap) |
-| 2 | App website | `TODO: https://<deploy>.vercel.app` (web/ demo, deploy on Lyso tap) |
+| 1 | Codebase | https://github.com/agungvg/intentshroud (public, main) |
+| 2 | App website | https://intentshroud.vercel.app (Vercel production, deployment dpl_B4XQVFqZhT7eQMwegMA3ztbwQJNj) |
 | 3 | X post | `TODO: https://x.com/<handle>/status/<id>` (draft below, post on Lyso tap) |
 | 4 | Video pitch | `TODO: <video URL>` (local file ready: `docs/demo.mp4`, 2:15, 1080p, captioned) |
 
@@ -66,7 +67,7 @@ TypeScript (strict), Node ≥20, NEAR Intents 1Click API, MCP stdio, vitest, van
 ## X post draft (single post, 221/280 chars; 278 with 3 URLs at X's 23-char weighting — attach demo.mp4 or screenshots)
 
 ```
-IntentShroud for BNB Chain AI agents: guardrails → salted commitment → NEAR Intents 1Click dry quote (235 assets). Confidential quotes need partner JWT — keyless 401 honest. No keys/signing. Code TODO Demo TODO Video TODO
+IntentShroud for BNB Chain AI agents: guardrails → salted commitment → NEAR Intents 1Click dry quote (235 assets). Confidential quotes need partner JWT — keyless 401 honest. No keys/signing. Code https://github.com/agungvg/intentshroud Demo https://intentshroud.vercel.app Video TODO
 ```
 
 ## X thread draft (optional, 4 posts)
@@ -84,12 +85,12 @@ hidden, nullifier stops replay) → live pricing from NEAR Intents 1Click solver
 and we show that honestly instead of faking a shielded quote.
 
 4/ Agent-native via MCP (list_bsc_assets, evaluate_intent, policy), mobile web demo, dry-quote only
-by construction — no keys, no signing, cannot move funds. Code TODO · Demo TODO · Video TODO
+by construction — no keys, no signing, cannot move funds. Code https://github.com/agungvg/intentshroud · Demo https://intentshroud.vercel.app · Video TODO
 
 ## Pre-submit checklist (Lyso taps)
 - [ ] Re-check NEAR track rubric signed-in on HackQuest; confirm multi-track handling
-- [ ] Push public repo (secret-grep clean 2026-12-25; re-run before push)
-- [ ] Deploy web/ demo; verify live prices on the deployed URL (mobile + desktop)
+- [x] Push public repo https://github.com/agungvg/intentshroud (secret-grep clean 2026-12-25, 31 files)
+- [x] Deploy web/ demo https://intentshroud.vercel.app (READY, HTTP 200, mobile screenshot viewed 2026-12-25)
 - [ ] Upload docs/demo.mp4 (or attach to X post) and paste URL above
 - [ ] Post X draft; paste status URL above
 - [ ] Submit JWT application (JWT-APPLICATION-DRAFT.md) — earlier is better for judging window
